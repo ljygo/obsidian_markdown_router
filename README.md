@@ -27,6 +27,18 @@ Markdown Open Router 为此而创建：它作为 macOS 的 Markdown 默认打开
 - 已安装稳定版 Visual Studio Code
 - 可用的 Swift 编译器，例如 Xcode Command Line Tools
 
+### 下载预编译版本
+
+在 GitHub 的 Releases 页面下载
+`Markdown_Open_Router_v1.0.0_macOS_Apple_Silicon.zip`，解压后将
+`Markdown Open Router.app` 拖入 `/Applications`。
+
+该预编译版本仅支持 Apple Silicon（M 系列芯片）Mac。Intel Mac 用户可从源码构建。
+
+该 App 尚未经过 Apple 公证。首次启动时不需要自行签名，也不要启用“允许任何来源”：
+在 Finder 中按住 `Control` 点击或右键点击 App，选择“打开”，再在确认弹窗中选择“打开”。
+若仍被拦截，请前往“系统设置”->“隐私与安全性”，仅对该 App 点击“仍要打开 / Open Anyway”。
+
 ### 构建与安装
 
 ```zsh
@@ -64,6 +76,21 @@ Markdown Open Router exists to solve that problem. It becomes the macOS default 
 - Obsidian installed
 - Stable Visual Studio Code installed
 - A Swift compiler, such as Xcode Command Line Tools
+
+### Download a Prebuilt App
+
+Download `Markdown_Open_Router_v1.0.0_macOS_Apple_Silicon.zip` from the
+GitHub Releases page. Unzip it, then move `Markdown Open Router.app` to
+`/Applications`.
+
+This prebuilt release supports Apple Silicon (M-series) Macs only. Intel Mac
+users can build the app from source.
+
+The app is not notarized by Apple yet. You do not need to sign it yourself or
+enable apps from anywhere. On first launch, Control-click or right-click the
+app in Finder, choose “Open”, then choose “Open” again in the confirmation
+dialog. If macOS still blocks it, open System Settings -> Privacy & Security
+and select “Open Anyway” for this app only.
 
 ### Build and Install
 
