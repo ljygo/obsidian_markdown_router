@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Editor settings
+.vscode/
+
+# Build artifacts
+.build/
+output/
+*.app/
+*.dSYM/
