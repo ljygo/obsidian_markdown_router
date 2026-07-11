@@ -39,7 +39,7 @@ Markdown Open Router 为此而创建：它作为 macOS 的 Markdown 默认打开
 在 Finder 中按住 `Control` 点击或右键点击 App，选择“打开”，再在确认弹窗中选择“打开”。
 若仍被拦截，请前往“系统设置”->“隐私与安全性”，仅对该 App 点击“仍要打开 / Open Anyway”。
 
-### 构建与安装
+### 从源码构建
 
 ```zsh
 chmod +x build-app.sh
@@ -48,7 +48,15 @@ chmod +x build-app.sh
 
 脚本会在 macOS 临时目录中构建并验证 `Markdown Open Router.app`，然后在终端显示其准确位置。
 
-将 App 拖入 `/Applications` 后，在 Finder 中选中任意 Markdown 文件，使用“显示简介”中的“打开方式”选择 Markdown Open Router，并点击“全部更改…”。
+### 设为默认 Markdown 打开应用
+
+1. 将 `Markdown Open Router.app` 拖入 `/Applications`。
+2. 在 Finder 中选中任意 Markdown 文件。
+3. 按 `Command-I`，打开“显示简介”。
+4. 在“打开方式”中选择 `Markdown Open Router`。
+5. 点击“全部更改…”，并在确认弹窗中选择“继续”。
+
+此设置会将 Markdown Open Router 设为 Markdown 文件的默认打开应用。之后双击 Vault 内的文件会在 Obsidian 中打开；双击 Vault 外的文件会在 Visual Studio Code 中打开。
 
 程序没有常规窗口；直接启动时会自动退出。这是预期行为。
 
@@ -92,7 +100,7 @@ app in Finder, choose “Open”, then choose “Open” again in the confirmati
 dialog. If macOS still blocks it, open System Settings -> Privacy & Security
 and select “Open Anyway” for this app only.
 
-### Build and Install
+### Build from Source
 
 ```zsh
 chmod +x build-app.sh
@@ -101,7 +109,15 @@ chmod +x build-app.sh
 
 The script builds and verifies `Markdown Open Router.app` in a macOS temporary directory, then prints its exact location.
 
-Move the app to `/Applications`. In Finder, select any Markdown file, choose Markdown Open Router under “Open with” in Get Info, then select “Change All...”.
+### Set as the Default Markdown App
+
+1. Move `Markdown Open Router.app` to `/Applications`.
+2. In Finder, select any Markdown file.
+3. Press `Command-I` to open Get Info.
+4. Under “Open with”, choose `Markdown Open Router`.
+5. Select “Change All...”, then choose “Continue” in the confirmation dialog.
+
+This makes Markdown Open Router the default app for Markdown files. Double-clicking vault files opens them in Obsidian; double-clicking files outside a vault opens them in Visual Studio Code.
 
 The app has no normal window and exits when launched without a Markdown file. This is expected behavior.
 
